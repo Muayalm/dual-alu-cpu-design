@@ -1,59 +1,34 @@
 # Dual-ALU CPU Design
 
-An 8-bit CPU implemented in SystemVerilog using a dual-ALU architecture and a custom 16-bit instruction format.
+An AI-assisted academic project exploring an 8-bit CPU architecture implemented in SystemVerilog using Xilinx Vivado.
+
+## Project Overview
+
+This project explores the fundamental components of a processor, including arithmetic and logic units, registers, memory, instruction decoding, and control flow.
 
 ## Architecture
 
 - 8-bit datapath
 - 16-bit instruction format
-- 8 general-purpose registers with a protected zero register
-- 256-word instruction memory
-- 256-byte data memory
 - Dual arithmetic and logic units
-- Program counter and control unit
-- Status register with Zero, Negative, Carry, and Overflow flags
+- General-purpose register file
+- Instruction and data memory
+- Program counter
+- Control unit
+- Zero, Negative, Carry, and Overflow flags
 
-## Supported Instructions
+## Supported Operations
 
-| Category | Instructions |
-| --- | --- |
-| Arithmetic | ADD, SUB, ADDI, SLT |
-| Logical | AND, OR, XOR, NOT |
-| Shift | SLL, SRL, SRA |
-| Memory | LW, SW |
-| Branch | BEQ, BNE, BLT, BGE |
-| Control | J, HALT |
-
-## RTL Modules
-
-| Module | Description |
-| --- | --- |
-| alu1.sv | Arithmetic and comparison operations |
-| alu2.sv | Logical and shift operations |
-| control_unit.sv | Instruction decoding and control signals |
-| register_file.sv | Register storage and access |
-| imem.sv | Instruction memory |
-| dmem.sv | Data memory |
-| pc.sv | Program counter |
-| result_mux.sv | Result and write-back selection |
-| status_register.sv | Processor status flags |
-| dual_alu_cpu.sv | Top-level CPU module |
+- Arithmetic operations
+- Logical operations
+- Shift operations
+- Memory access
+- Conditional branches
+- Jump and halt instructions
 
 ## Verification
 
-The project includes an integration testbench and a directed testbench covering:
-
-- Instruction execution
-- Register updates
-- Memory operations
-- Program counter behavior
-- Zero register protection
-- Carry and borrow handling
-- Signed overflow
-- Flag preservation
-- Shift boundary conditions
-
-Hexadecimal memory initialization and expected output files are included.
+The repository includes simulation and directed testbench files covering instruction execution, register operations, memory access, status flags, and boundary conditions.
 
 ## Technologies
 
@@ -63,19 +38,28 @@ Hexadecimal memory initialization and expected output files are included.
 - Digital Logic
 - Functional Simulation
 
-## Getting Started
+## Repository Contents
 
-1. Clone or download the repository.
-2. Open the included .xpr project in Vivado.
-3. Select the desired simulation testbench.
-4. Run Behavioral Simulation.
-5. Inspect the waveform and test results.
+- SystemVerilog source files
+- Simulation testbenches
+- Hexadecimal memory initialization files
+- Vivado project file
+
+## AI Assistance and Learning Context
+
+This project was developed as a university course assignment with extensive generative AI assistance in architecture design, code generation, and testbench development.
+
+The repository documents an academic learning experience rather than an independently engineered processor implementation.
+
+Further study is needed to develop a deeper understanding of the architecture and its implementation.
 
 ## Academic Context
 
-Developed as a Computer Architecture course project at Izmir Bakircay University, Department of Computer Engineering, 2026.
+- University: Izmir Bakircay University
+- Department: Computer Engineering
+- Course: Computer Architecture
+- Year: 2026
 
-## Author
+## Student
 
 Muhammet Ali Yalım
-
